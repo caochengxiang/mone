@@ -13,7 +13,7 @@ import java.util.concurrent.TimeUnit;
 @Slf4j
 public class MoonshotServer implements IFileServer {
 
-    private static final String MoonshotKey = "sk-6yRec7Pv9Fpm2d1SH7nJ5HKEAk9vrrppvwyM0Qk7nwGAAKtk";
+    private static final String MoonshotKey = "dummy";
 
     private static final String MoonshotHost = "https://api.moonshot.cn";
 
